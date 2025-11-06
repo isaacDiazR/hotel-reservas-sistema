@@ -1,0 +1,377 @@
+[
+    {
+        "dia": 1,
+        "fecha": "2025-11-01T19:51:23.465425",
+        "metricas": {
+            "cobertura": {
+                "cobertura_porcentaje": 80.0,
+                "lineas_ejecutadas": 800,
+                "lineas_totales": 1000,
+                "lineas_no_cubiertas": 200,
+                "estado": "VERDE"
+            },
+            "tasa_exito": {
+                "tasa_exito": 70.0,
+                "pruebas_exitosas": 35,
+                "pruebas_fallidas": 15,
+                "pruebas_totales": 50,
+                "estado": "AMARILLO"
+            },
+            "densidad_defectos": {
+                "densidad": 18.0,
+                "defectos": 18,
+                "kloc": 1.0,
+                "estado": "ROJO"
+            },
+            "severidad": {
+                "criticos": 5,
+                "mayores": 8,
+                "menores": 5,
+                "total": 18,
+                "porcentaje_criticos": 27.78,
+                "porcentaje_mayores": 44.44,
+                "porcentaje_menores": 27.78,
+                "estado": "ROJO"
+            },
+            "criterios_salida": {
+                "listo_para_liberar": false,
+                "criterios_cumplidos": 0,
+                "criterios_totales": 5,
+                "porcentaje_cumplimiento": 0.0,
+                "estado": "NO LISTO",
+                "detalles": [
+                    {
+                        "nombre": "Cobertura de Código",
+                        "cumplido": false,
+                        "valor_actual": "65.5%",
+                        "valor_requerido": "80.0%"
+                    },
+                    {
+                        "nombre": "Tasa de Éxito",
+                        "cumplido": false,
+                        "valor_actual": "70.00%",
+                        "valor_requerido": "85.0%"
+                    },
+                    {
+                        "nombre": "Defectos Críticos",
+                        "cumplido": false,
+                        "valor_actual": "5",
+                        "valor_requerido": "0"
+                    },
+                    {
+                        "nombre": "Densidad de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "18.00",
+                        "valor_requerido": "≤ 5.0"
+                    },
+                    {
+                        "nombre": "Tendencia de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "INSUFICIENTE",
+                        "valor_requerido": "ESTABLE o DECRECIENTE"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "dia": 2,
+        "fecha": "2025-11-02T19:51:23.467256",
+        "metricas": {
+            "cobertura": {
+                "cobertura_porcentaje": 80.0,
+                "lineas_ejecutadas": 800,
+                "lineas_totales": 1000,
+                "lineas_no_cubiertas": 200,
+                "estado": "VERDE"
+            },
+            "tasa_exito": {
+                "tasa_exito": 77.33,
+                "pruebas_exitosas": 58,
+                "pruebas_fallidas": 17,
+                "pruebas_totales": 75,
+                "estado": "AMARILLO"
+            },
+            "densidad_defectos": {
+                "densidad": 22.0,
+                "defectos": 22,
+                "kloc": 1.0,
+                "estado": "ROJO"
+            },
+            "severidad": {
+                "criticos": 3,
+                "mayores": 11,
+                "menores": 8,
+                "total": 22,
+                "porcentaje_criticos": 13.64,
+                "porcentaje_mayores": 50.0,
+                "porcentaje_menores": 36.36,
+                "estado": "ROJO"
+            },
+            "criterios_salida": {
+                "listo_para_liberar": false,
+                "criterios_cumplidos": 0,
+                "criterios_totales": 5,
+                "porcentaje_cumplimiento": 0.0,
+                "estado": "NO LISTO",
+                "detalles": [
+                    {
+                        "nombre": "Cobertura de Código",
+                        "cumplido": false,
+                        "valor_actual": "72.3%",
+                        "valor_requerido": "80.0%"
+                    },
+                    {
+                        "nombre": "Tasa de Éxito",
+                        "cumplido": false,
+                        "valor_actual": "77.33%",
+                        "valor_requerido": "85.0%"
+                    },
+                    {
+                        "nombre": "Defectos Críticos",
+                        "cumplido": false,
+                        "valor_actual": "3",
+                        "valor_requerido": "0"
+                    },
+                    {
+                        "nombre": "Densidad de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "22.00",
+                        "valor_requerido": "≤ 5.0"
+                    },
+                    {
+                        "nombre": "Tendencia de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "CRECIENTE",
+                        "valor_requerido": "ESTABLE o DECRECIENTE"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "dia": 3,
+        "fecha": "2025-11-03T19:51:23.468665",
+        "metricas": {
+            "cobertura": {
+                "cobertura_porcentaje": 80.0,
+                "lineas_ejecutadas": 800,
+                "lineas_totales": 1000,
+                "lineas_no_cubiertas": 200,
+                "estado": "VERDE"
+            },
+            "tasa_exito": {
+                "tasa_exito": 82.11,
+                "pruebas_exitosas": 78,
+                "pruebas_fallidas": 17,
+                "pruebas_totales": 95,
+                "estado": "AMARILLO"
+            },
+            "densidad_defectos": {
+                "densidad": 20.0,
+                "defectos": 20,
+                "kloc": 1.0,
+                "estado": "ROJO"
+            },
+            "severidad": {
+                "criticos": 2,
+                "mayores": 9,
+                "menores": 9,
+                "total": 20,
+                "porcentaje_criticos": 10.0,
+                "porcentaje_mayores": 45.0,
+                "porcentaje_menores": 45.0,
+                "estado": "AMARILLO"
+            },
+            "criterios_salida": {
+                "listo_para_liberar": false,
+                "criterios_cumplidos": 0,
+                "criterios_totales": 5,
+                "porcentaje_cumplimiento": 0.0,
+                "estado": "NO LISTO",
+                "detalles": [
+                    {
+                        "nombre": "Cobertura de Código",
+                        "cumplido": false,
+                        "valor_actual": "78.9%",
+                        "valor_requerido": "80.0%"
+                    },
+                    {
+                        "nombre": "Tasa de Éxito",
+                        "cumplido": false,
+                        "valor_actual": "82.11%",
+                        "valor_requerido": "85.0%"
+                    },
+                    {
+                        "nombre": "Defectos Críticos",
+                        "cumplido": false,
+                        "valor_actual": "2",
+                        "valor_requerido": "0"
+                    },
+                    {
+                        "nombre": "Densidad de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "20.00",
+                        "valor_requerido": "≤ 5.0"
+                    },
+                    {
+                        "nombre": "Tendencia de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "CRECIENTE",
+                        "valor_requerido": "ESTABLE o DECRECIENTE"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "dia": 4,
+        "fecha": "2025-11-04T19:51:23.470521",
+        "metricas": {
+            "cobertura": {
+                "cobertura_porcentaje": 80.0,
+                "lineas_ejecutadas": 800,
+                "lineas_totales": 1000,
+                "lineas_no_cubiertas": 200,
+                "estado": "VERDE"
+            },
+            "tasa_exito": {
+                "tasa_exito": 88.18,
+                "pruebas_exitosas": 97,
+                "pruebas_fallidas": 13,
+                "pruebas_totales": 110,
+                "estado": "VERDE"
+            },
+            "densidad_defectos": {
+                "densidad": 15.0,
+                "defectos": 15,
+                "kloc": 1.0,
+                "estado": "ROJO"
+            },
+            "severidad": {
+                "criticos": 1,
+                "mayores": 6,
+                "menores": 8,
+                "total": 15,
+                "porcentaje_criticos": 6.67,
+                "porcentaje_mayores": 40.0,
+                "porcentaje_menores": 53.33,
+                "estado": "AMARILLO"
+            },
+            "criterios_salida": {
+                "listo_para_liberar": false,
+                "criterios_cumplidos": 3,
+                "criterios_totales": 5,
+                "porcentaje_cumplimiento": 60.0,
+                "estado": "CASI LISTO",
+                "detalles": [
+                    {
+                        "nombre": "Cobertura de Código",
+                        "cumplido": true,
+                        "valor_actual": "83.7%",
+                        "valor_requerido": "80.0%"
+                    },
+                    {
+                        "nombre": "Tasa de Éxito",
+                        "cumplido": true,
+                        "valor_actual": "88.18%",
+                        "valor_requerido": "85.0%"
+                    },
+                    {
+                        "nombre": "Defectos Críticos",
+                        "cumplido": false,
+                        "valor_actual": "1",
+                        "valor_requerido": "0"
+                    },
+                    {
+                        "nombre": "Densidad de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "15.00",
+                        "valor_requerido": "≤ 5.0"
+                    },
+                    {
+                        "nombre": "Tendencia de Defectos",
+                        "cumplido": true,
+                        "valor_actual": "DECRECIENTE",
+                        "valor_requerido": "ESTABLE o DECRECIENTE"
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "dia": 5,
+        "fecha": "2025-11-05T19:51:23.472136",
+        "metricas": {
+            "cobertura": {
+                "cobertura_porcentaje": 80.0,
+                "lineas_ejecutadas": 800,
+                "lineas_totales": 1000,
+                "lineas_no_cubiertas": 200,
+                "estado": "VERDE"
+            },
+            "tasa_exito": {
+                "tasa_exito": 92.0,
+                "pruebas_exitosas": 115,
+                "pruebas_fallidas": 10,
+                "pruebas_totales": 125,
+                "estado": "VERDE"
+            },
+            "densidad_defectos": {
+                "densidad": 11.0,
+                "defectos": 11,
+                "kloc": 1.0,
+                "estado": "ROJO"
+            },
+            "severidad": {
+                "criticos": 0,
+                "mayores": 4,
+                "menores": 7,
+                "total": 11,
+                "porcentaje_criticos": 0.0,
+                "porcentaje_mayores": 36.36,
+                "porcentaje_menores": 63.64,
+                "estado": "VERDE"
+            },
+            "criterios_salida": {
+                "listo_para_liberar": true,
+                "criterios_cumplidos": 4,
+                "criterios_totales": 5,
+                "porcentaje_cumplimiento": 80.0,
+                "estado": "LISTO PARA LIBERAR",
+                "detalles": [
+                    {
+                        "nombre": "Cobertura de Código",
+                        "cumplido": true,
+                        "valor_actual": "87.2%",
+                        "valor_requerido": "80.0%"
+                    },
+                    {
+                        "nombre": "Tasa de Éxito",
+                        "cumplido": true,
+                        "valor_actual": "92.00%",
+                        "valor_requerido": "85.0%"
+                    },
+                    {
+                        "nombre": "Defectos Críticos",
+                        "cumplido": true,
+                        "valor_actual": "0",
+                        "valor_requerido": "0"
+                    },
+                    {
+                        "nombre": "Densidad de Defectos",
+                        "cumplido": false,
+                        "valor_actual": "11.00",
+                        "valor_requerido": "≤ 5.0"
+                    },
+                    {
+                        "nombre": "Tendencia de Defectos",
+                        "cumplido": true,
+                        "valor_actual": "DECRECIENTE",
+                        "valor_requerido": "ESTABLE o DECRECIENTE"
+                    }
+                ]
+            }
+        }
+    }
+]
